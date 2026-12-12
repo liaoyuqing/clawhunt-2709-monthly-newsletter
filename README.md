@@ -65,7 +65,7 @@
 
     node scripts/check.mjs
 
-预期输出：逐条打印 PASS/FAIL，最后五行是 AC1–AC4 与 HYGIENE 的判定，末行为 RESULT: ALL CHECKS PASS（退出码 0）。
+预期输出：逐条打印 PASS/FAIL，最后五行是 AC1–AC4 与 HYGIENE 的判定，末行为 RESULT: ALL 39 CHECKS PASS（退出码 0）。
 
     node scripts/check-negative.mjs
 
