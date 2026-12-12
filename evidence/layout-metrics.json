@@ -1,0 +1,38 @@
+{
+  "viewportWidth": 600,
+  "variants": [
+    {
+      "name": "full",
+      "source": "src/templates/issue-full.html",
+      "moduleCount": 7,
+      "modulesVisible": true,
+      "minModuleHeight": 184.9,
+      "maxGap": 0,
+      "horizontalOverflow": false,
+      "scrollWidth": 600,
+      "pageHeight": 3381
+    },
+    {
+      "name": "minus-podcast",
+      "source": "dist/variants/issue-full-minus-podcast.html",
+      "moduleCount": 6,
+      "modulesVisible": true,
+      "minModuleHeight": 184.9,
+      "maxGap": 0,
+      "horizontalOverflow": false,
+      "scrollWidth": 600,
+      "pageHeight": 3088
+    },
+    {
+      "name": "repeat-events",
+      "source": "dist/variants/issue-full-repeat-events.html",
+      "moduleCount": 8,
+      "modulesVisible": true,
+      "minModuleHeight": 184.9,
+      "maxGap": 0,
+      "horizontalOverflow": false,
+      "scrollWidth": 600,
+      "pageHeight": 3961
+    }
+  ]
+}

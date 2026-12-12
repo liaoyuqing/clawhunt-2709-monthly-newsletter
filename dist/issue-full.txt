@@ -1,0 +1,76 @@
+合序会员空间 · 会员通讯
+第 24 期 · 2026 年 12 月
+主题：12月通讯 · 六场活动开放报名｜会员端见
+
+【本月导读】
+十二月，需求、撮合与回访收进了同一条流程：会员提交、平台撮合、事后回访都能留下记录。本月三项工具上新，六场活动开放报名。
+
+【平台新功能】
+1. 需求对接台
+   会员在会员端一处提交需求，系统按行业与交付期给出候选供给方，进度与回访记录同页可查。
+   详情： https://member.he-xu.example/features/needs-desk
+2. 活动日程一键加入
+   本月的会员活动可一键加入个人日程，活动前一天在会员端提醒，临时改期也会同步更新。
+   详情： https://member.he-xu.example/features/event-sync
+3. 企业资料卡改版
+   会员可自行维护行业、区域与在办项目，撮合时平台只看这张卡上的信息。
+   详情： https://member.he-xu.example/features/profile-card
+
+【活动日历】
+· 12月04日 14:00 供应链金融闭门会（闭门会）
+  报名： https://member.he-xu.example/events/event-supply-finance/signup
+· 12月11日 09:30 会员开放日：走进泓川精工（参访）
+  报名： https://member.he-xu.example/events/event-open-day/signup
+· 12月18日 13:30 品牌出海实务工作坊（工作坊）
+  报名： https://member.he-xu.example/events/event-brand-go/signup
+· 12月22日 18:00 年末会员长桌晚宴（晚宴）
+  报名： https://member.he-xu.example/events/event-year-end/signup
+· 12月27日 15:00 《长桌夜谈》线下录制（录制）
+  报名： https://member.he-xu.example/events/event-podcast-live/signup
+· 1月08日 10:00 新会员见面会（见面会）
+  报名： https://member.he-xu.example/events/event-new-member/signup
+
+【会员动态】
+· 泓川精工 · 二期产线数字化改造完成
+  两条产线接入统一排程，交付周期按其内部测算缩短约两成；下一步把供应商协同也搬进会员端。
+· 一家华南会员企业 · 新增两个区域仓
+  仓储节点扩容后调拨半径更短；按会员要求，本条不披露企业名称与具体位置。
+· 栖野文旅 · 冬季线路联合发布
+  与三家会员企业联手上线冬季短途线路，首发团已在会员端开放报名。
+· 一家工业软件会员企业 · 完成一轮产业基金对接
+  在平台撮合下完成首轮沟通，具体机构与金额按会员要求不公开。
+
+【资源快讯】
+需求：
+· 寻华东区精密注塑产能（制造）
+  月需求约 8 万件，交付期 45 天，要求具备两道表面处理工序。
+· 寻消费品品牌视觉升级（设计）
+  含包装体系与电商详情页，期望 6 周内出第一版。
+· 寻东南亚跨境结算与海外仓（跨境）
+  需覆盖两地，结算与仓配由同一服务商承接。
+供给：
+· 800 平方米恒温仓短期出租（场地）
+  位于华南，可按月起租，支持分批入库。
+· 工业设备预测性维护方案（服务）
+  适配中小产线，按设备台数计费，含季度巡检。
+· 会员企业校招与实习对接通道（人才）
+  明年一季度可排期，面向制造与数字化岗位。
+对接请走会员端，不在邮件里留任何联系方式： https://member.he-xu.example/resources/new
+
+【创始人播客】
+第 24 期 · 38 分钟
+把「资源」做成可交付的承诺
+合序会员空间创始人沈叙聊会员制空间怎么从场地运营转向撮合：先做可信的供给，再谈规模。
+收听： https://podcast.he-xu.example/ep-24
+
+【常见问题】
+· 会员端怎么提交资源对接？
+  https://member.he-xu.example/help/faq#submit-need
+· 活动报名后可以转让名额吗？
+  https://member.he-xu.example/help/faq#transfer-seat
+· 企业资料卡由谁维护？
+  https://member.he-xu.example/help/faq#profile-owner
+
+——
+本期为示例内容，所涉企业与人物均为虚构。
+会员端： https://member.he-xu.example/settings

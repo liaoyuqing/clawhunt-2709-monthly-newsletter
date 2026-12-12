@@ -1,0 +1,21 @@
+合序会员空间 · 会员通讯
+第 24 期 · 2026 年 12 月
+主题：12月通讯 · 需求对接台上线｜报名本月活动
+
+【本月导读】
+十二月，我们把需求对接、活动报名与企业资料卡三件事做进会员端。这一期只留三个栏目，先看用得上的。
+
+【平台新功能】
+1. 需求对接台
+   在会员端一处提交需求，系统按行业与交付期给出候选供给方，进度与回访记录同页可查。
+   详情： https://member.he-xu.example/features/needs-desk
+
+【活动日历】
+· 12月04日 14:00 供应链金融闭门会（闭门会）
+  报名： https://member.he-xu.example/events/event-supply-finance/signup
+· 12月11日 09:30 会员开放日：走进泓川精工（参访）
+  报名： https://member.he-xu.example/events/event-open-day/signup
+
+——
+本期为示例内容，所涉企业与人物均为虚构。
+会员端： https://member.he-xu.example/settings

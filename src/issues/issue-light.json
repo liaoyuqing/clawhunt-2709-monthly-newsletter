@@ -1,0 +1,47 @@
+{
+  "slug": "issue-light",
+  "subject": "12月通讯 · 需求对接台上线｜报名本月活动",
+  "preheader": "三件小事：对接台、日程与资料卡。文末可直接报名。",
+  "issue_label": "第 24 期 · 2026 年 12 月",
+  "site_base": "https://member.he-xu.example",
+  "modules": [
+    "digest",
+    "features",
+    "events"
+  ],
+  "data": {
+    "digest": {
+      "digest_text": "十二月，我们把需求对接、活动报名与企业资料卡三件事做进会员端。这一期只留三个栏目，先看用得上的。"
+    },
+    "features": {
+      "items": [
+        {
+          "id": "needs-desk",
+          "thumb": "feature_thumb_1",
+          "title": "需求对接台",
+          "body": "在会员端一处提交需求，系统按行业与交付期给出候选供给方，进度与回访记录同页可查。"
+        }
+      ]
+    },
+    "events": {
+      "items": [
+        {
+          "id": "event-supply-finance",
+          "day": "04",
+          "mon": "DEC",
+          "date_label": "12月04日 14:00",
+          "type": "闭门会",
+          "name": "供应链金融闭门会"
+        },
+        {
+          "id": "event-open-day",
+          "day": "11",
+          "mon": "DEC",
+          "date_label": "12月11日 09:30",
+          "type": "参访",
+          "name": "会员开放日：走进泓川精工"
+        }
+      ]
+    }
+  }
+}

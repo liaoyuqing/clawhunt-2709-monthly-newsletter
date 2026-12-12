@@ -1,0 +1,196 @@
+{
+  "slug": "issue-full",
+  "subject": "12月通讯 · 六场活动开放报名｜会员端见",
+  "preheader": "需求对接台、三项新工具与六场活动，这一期都写全了。",
+  "issue_label": "第 24 期 · 2026 年 12 月",
+  "site_base": "https://member.he-xu.example",
+  "modules": [
+    "digest",
+    "features",
+    "events",
+    "members",
+    "resources",
+    "podcast",
+    "faq"
+  ],
+  "data": {
+    "digest": {
+      "digest_text": "十二月，需求、撮合与回访收进了同一条流程：会员提交、平台撮合、事后回访都能留下记录。本月三项工具上新，六场活动开放报名。"
+    },
+    "features": {
+      "items": [
+        {
+          "id": "needs-desk",
+          "thumb": "feature_thumb_1",
+          "title": "需求对接台",
+          "body": "会员在会员端一处提交需求，系统按行业与交付期给出候选供给方，进度与回访记录同页可查。"
+        },
+        {
+          "id": "event-sync",
+          "thumb": "feature_thumb_2",
+          "title": "活动日程一键加入",
+          "body": "本月的会员活动可一键加入个人日程，活动前一天在会员端提醒，临时改期也会同步更新。"
+        },
+        {
+          "id": "profile-card",
+          "thumb": "feature_thumb_3",
+          "title": "企业资料卡改版",
+          "body": "会员可自行维护行业、区域与在办项目，撮合时平台只看这张卡上的信息。"
+        }
+      ]
+    },
+    "events": {
+      "items": [
+        {
+          "id": "event-supply-finance",
+          "day": "04",
+          "mon": "DEC",
+          "date_label": "12月04日 14:00",
+          "type": "闭门会",
+          "name": "供应链金融闭门会"
+        },
+        {
+          "id": "event-open-day",
+          "day": "11",
+          "mon": "DEC",
+          "date_label": "12月11日 09:30",
+          "type": "参访",
+          "name": "会员开放日：走进泓川精工"
+        },
+        {
+          "id": "event-brand-go",
+          "day": "18",
+          "mon": "DEC",
+          "date_label": "12月18日 13:30",
+          "type": "工作坊",
+          "name": "品牌出海实务工作坊"
+        },
+        {
+          "id": "event-year-end",
+          "day": "22",
+          "mon": "DEC",
+          "date_label": "12月22日 18:00",
+          "type": "晚宴",
+          "name": "年末会员长桌晚宴"
+        },
+        {
+          "id": "event-podcast-live",
+          "day": "27",
+          "mon": "DEC",
+          "date_label": "12月27日 15:00",
+          "type": "录制",
+          "name": "《长桌夜谈》线下录制"
+        },
+        {
+          "id": "event-new-member",
+          "day": "08",
+          "mon": "JAN",
+          "date_label": "1月08日 10:00",
+          "type": "见面会",
+          "name": "新会员见面会"
+        }
+      ]
+    },
+    "members": {
+      "items": [
+        {
+          "id": "member-a",
+          "authorized": true,
+          "name": "泓川精工",
+          "tag": "会员进展",
+          "title": "二期产线数字化改造完成",
+          "body": "两条产线接入统一排程，交付周期按其内部测算缩短约两成；下一步把供应商协同也搬进会员端。"
+        },
+        {
+          "id": "member-b",
+          "authorized": false,
+          "anon_label": "一家华南会员企业",
+          "tag": "匿名分享",
+          "title": "新增两个区域仓",
+          "body": "仓储节点扩容后调拨半径更短；按会员要求，本条不披露企业名称与具体位置。"
+        },
+        {
+          "id": "member-c",
+          "authorized": true,
+          "name": "栖野文旅",
+          "tag": "会员合作",
+          "title": "冬季线路联合发布",
+          "body": "与三家会员企业联手上线冬季短途线路，首发团已在会员端开放报名。"
+        },
+        {
+          "id": "member-d",
+          "authorized": false,
+          "anon_label": "一家工业软件会员企业",
+          "tag": "匿名分享",
+          "title": "完成一轮产业基金对接",
+          "body": "在平台撮合下完成首轮沟通，具体机构与金额按会员要求不公开。"
+        }
+      ]
+    },
+    "resources": {
+      "demand": [
+        {
+          "tag": "制造",
+          "title": "寻华东区精密注塑产能",
+          "body": "月需求约 8 万件，交付期 45 天，要求具备两道表面处理工序。"
+        },
+        {
+          "tag": "设计",
+          "title": "寻消费品品牌视觉升级",
+          "body": "含包装体系与电商详情页，期望 6 周内出第一版。"
+        },
+        {
+          "tag": "跨境",
+          "title": "寻东南亚跨境结算与海外仓",
+          "body": "需覆盖两地，结算与仓配由同一服务商承接。"
+        }
+      ],
+      "supply": [
+        {
+          "tag": "场地",
+          "title": "800 平方米恒温仓短期出租",
+          "body": "位于华南，可按月起租，支持分批入库。"
+        },
+        {
+          "tag": "服务",
+          "title": "工业设备预测性维护方案",
+          "body": "适配中小产线，按设备台数计费，含季度巡检。"
+        },
+        {
+          "tag": "人才",
+          "title": "会员企业校招与实习对接通道",
+          "body": "明年一季度可排期，面向制造与数字化岗位。"
+        }
+      ]
+    },
+    "podcast": {
+      "items": [
+        {
+          "id": "podcast-24",
+          "cover": "podcast_cover",
+          "ep": "第 24 期",
+          "duration": "38 分钟",
+          "title": "把「资源」做成可交付的承诺",
+          "desc": "合序会员空间创始人沈叙聊会员制空间怎么从场地运营转向撮合：先做可信的供给，再谈规模。",
+          "listen_url": "https://podcast.he-xu.example/ep-24"
+        }
+      ]
+    },
+    "faq": {
+      "items": [
+        {
+          "id": "submit-need",
+          "q": "会员端怎么提交资源对接？"
+        },
+        {
+          "id": "transfer-seat",
+          "q": "活动报名后可以转让名额吗？"
+        },
+        {
+          "id": "profile-owner",
+          "q": "企业资料卡由谁维护？"
+        }
+      ]
+    }
+  }
+}

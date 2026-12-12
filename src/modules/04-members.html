@@ -1,0 +1,26 @@
+<table role="presentation" class="module" data-module="members" data-max-blocks="2" data-max-items="4" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;border-collapse:collapse;">
+  <tr>
+    <td style="padding:32px 40px 4px 40px;">
+      <div style="font:600 10px/1.5 'Helvetica Neue',Arial,sans-serif;letter-spacing:0.2em;color:#A9772F;">{{module_index}} / 会员动态</div>
+      <div style="padding-top:8px;font:600 22px/1.4 Georgia,'Songti SC','STSong',serif;color:#1C2A24;">同行最近在做什么</div>
+      <div style="padding-top:6px;font:400 12px/1.7 'Helvetica Neue',Arial,sans-serif;color:#7A7E74;">2–4 条 · 仅展示已获授权的企业进展，未授权条目匿名化</div>
+    </td>
+  </tr>
+  {{#each items}}
+  <tr class="item" data-item="members" data-consent="{{consent}}">
+    <td style="padding:16px 40px 0 40px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;">
+        <tr>
+          <td width="3" style="width:3px;background:#A9772F;font-size:0;line-height:0;">&nbsp;</td>
+          <td style="padding-left:14px;">
+            <div style="font:600 9px/1.5 'Helvetica Neue',Arial,sans-serif;letter-spacing:0.16em;color:#8A7A63;">{{tag}}</div>
+            <div style="padding-top:4px;font:600 15px/1.5 'Helvetica Neue',Arial,sans-serif;color:#1C2A24;">{{display}} · {{title}}</div>
+            <div style="padding-top:4px;font:400 13px/1.75 'Helvetica Neue',Arial,sans-serif;color:#5E665D;">{{body}}</div>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  {{/each}}
+  <tr><td style="padding:28px 40px 0 40px;"><div style="border-top:1px solid #DED5C5;height:0;font-size:0;line-height:0;">&nbsp;</div></td></tr>
+</table>

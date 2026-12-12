@@ -1,0 +1,80 @@
+{
+  "budgetBytes": 102400,
+  "limitBytes": 102400,
+  "issues": [
+    {
+      "name": "issue-light",
+      "html": "src/templates/issue-light.html",
+      "text": "dist/issue-light.txt",
+      "bytes": 11133,
+      "textBytes": 940,
+      "modules": 3
+    },
+    {
+      "name": "issue-full",
+      "html": "src/templates/issue-full.html",
+      "text": "dist/issue-full.txt",
+      "bytes": 40386,
+      "textBytes": 3976,
+      "modules": 7
+    },
+    {
+      "name": "issue-full-minus-podcast",
+      "html": "dist/variants/issue-full-minus-podcast.html",
+      "bytes": 37297,
+      "modules": 6,
+      "variantOf": "issue-full"
+    },
+    {
+      "name": "issue-full-repeat-events",
+      "html": "dist/variants/issue-full-repeat-events.html",
+      "bytes": 50780,
+      "modules": 8,
+      "variantOf": "issue-full"
+    }
+  ],
+  "moduleCaps": [
+    {
+      "slug": "digest",
+      "label": "本月导读",
+      "maxBlocks": 2,
+      "maxItems": 1
+    },
+    {
+      "slug": "features",
+      "label": "平台新功能",
+      "maxBlocks": 2,
+      "maxItems": 3
+    },
+    {
+      "slug": "events",
+      "label": "活动日历",
+      "maxBlocks": 2,
+      "maxItems": 6
+    },
+    {
+      "slug": "members",
+      "label": "会员动态",
+      "maxBlocks": 2,
+      "maxItems": 4
+    },
+    {
+      "slug": "resources",
+      "label": "资源快讯",
+      "maxBlocks": 2,
+      "maxItems": 6
+    },
+    {
+      "slug": "podcast",
+      "label": "创始人播客",
+      "maxBlocks": 2,
+      "maxItems": 1
+    },
+    {
+      "slug": "faq",
+      "label": "常见问题入口",
+      "maxBlocks": 2,
+      "maxItems": 3
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "clawhunt-2709-monthly-newsletter",
+  "private": true,
+  "version": "1.0.0",
+  "description": "会员空间平台月度会员通讯邮件：模块化栏目模板与两期示例",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "check:negative": "node scripts/check-negative.mjs",
+    "check:layout": "node scripts/layout-check.mjs",
+    "shots": "node scripts/screenshots.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.65.2"
+  }
+}

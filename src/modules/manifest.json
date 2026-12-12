@@ -1,0 +1,54 @@
+{
+  "note": "每个栏目一个模块，模块可重复（最多 2 个实例）与删除；条目上限用于控制整封体积。",
+  "modules": [
+    {
+      "slug": "digest",
+      "file": "01-digest.html",
+      "label": "本月导读",
+      "maxBlocks": 2,
+      "maxItems": 1
+    },
+    {
+      "slug": "features",
+      "file": "02-features.html",
+      "label": "平台新功能",
+      "maxBlocks": 2,
+      "maxItems": 3
+    },
+    {
+      "slug": "events",
+      "file": "03-events.html",
+      "label": "活动日历",
+      "maxBlocks": 2,
+      "maxItems": 6
+    },
+    {
+      "slug": "members",
+      "file": "04-members.html",
+      "label": "会员动态",
+      "maxBlocks": 2,
+      "maxItems": 4
+    },
+    {
+      "slug": "resources",
+      "file": "05-resources.html",
+      "label": "资源快讯",
+      "maxBlocks": 2,
+      "maxItems": 6
+    },
+    {
+      "slug": "podcast",
+      "file": "06-podcast.html",
+      "label": "创始人播客",
+      "maxBlocks": 2,
+      "maxItems": 1
+    },
+    {
+      "slug": "faq",
+      "file": "07-faq.html",
+      "label": "常见问题入口",
+      "maxBlocks": 2,
+      "maxItems": 3
+    }
+  ]
+}

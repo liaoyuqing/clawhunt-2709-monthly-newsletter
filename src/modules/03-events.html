@@ -1,0 +1,34 @@
+<table role="presentation" class="module" data-module="events" data-max-blocks="2" data-max-items="6" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;border-collapse:collapse;">
+  <tr>
+    <td style="padding:32px 40px 4px 40px;">
+      <div style="font:600 10px/1.5 'Helvetica Neue',Arial,sans-serif;letter-spacing:0.2em;color:#A9772F;">{{module_index}} / 活动日历</div>
+      <div style="padding-top:8px;font:600 22px/1.4 Georgia,'Songti SC','STSong',serif;color:#1C2A24;">接下来可以报名的活动</div>
+      <div style="padding-top:6px;font:400 12px/1.7 'Helvetica Neue',Arial,sans-serif;color:#7A7E74;">日期、名称、类型标签与报名按钮，最多 6 条</div>
+    </td>
+  </tr>
+  {{#each items}}
+  <tr class="item" data-item="events">
+    <td style="padding:18px 40px 0 40px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;">
+        <tr>
+          <td width="54" valign="top" style="width:54px;">
+            <div style="font:600 25px/1 Georgia,'Songti SC','STSong',serif;color:#1F5A46;">{{day}}</div>
+            <div style="padding-top:5px;font:600 9px/1 'Helvetica Neue',Arial,sans-serif;letter-spacing:0.14em;color:#8A7A63;">{{mon}}</div>
+          </td>
+          <td valign="top" style="padding-left:10px;">
+            <div style="font:600 15px/1.5 'Helvetica Neue',Arial,sans-serif;color:#1C2A24;">{{name}}</div>
+            <div style="padding-top:7px;">
+              <span style="display:inline-block;padding:2px 7px;border:1px solid #DED5C5;border-radius:2px;font:600 10px/1.6 'Helvetica Neue',Arial,sans-serif;letter-spacing:0.08em;color:#6A5A3E;background:#F4EFE5;">{{type}}</span>
+              <span style="padding-left:8px;font:400 11px/1.6 'Helvetica Neue',Arial,sans-serif;color:#8A7A63;">{{date_label}}</span>
+            </div>
+          </td>
+          <td width="88" valign="middle" align="right" style="width:88px;text-align:right;">
+            <a href="{{site_base}}/events/{{id}}/signup" style="display:inline-block;padding:8px 12px;background:#1F5A46;color:#FBF8F2;font:600 11px/1 'Helvetica Neue',Arial,sans-serif;text-decoration:none;border-radius:2px;">报名</a>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  {{/each}}
+  <tr><td style="padding:28px 40px 0 40px;"><div style="border-top:1px solid #DED5C5;height:0;font-size:0;line-height:0;">&nbsp;</div></td></tr>
+</table>
