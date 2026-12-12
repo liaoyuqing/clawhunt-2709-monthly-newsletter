@@ -92,10 +92,11 @@ export function pngSize(buffer) {
 }
 
 export function parseSubjectDoc(markdown) {
-  const subjectSection = markdown.split("## 6 个示范")[1] || "";
+  const normalized = String(markdown).replace(/\r\n?/g, "\n");
+  const subjectSection = normalized.split("## 6 个示范")[1] || "";
   const subjectPart = subjectSection.split("## 预览文本")[0] || "";
   const subjectLines = subjectPart.split("\n").map((line) => line.match(/^\d+\.\s+(.*)$/)).filter(Boolean).map((m) => m[1].trim());
-  const previewPart = markdown.split("## 预览文本")[1] || "";
+  const previewPart = normalized.split("## 预览文本")[1] || "";
   const previewLines = previewPart.split("\n").map((line) => line.match(/^\d+\.\s+(.*)$/)).filter(Boolean).map((m) => m[1].trim());
   return { subjectLines, previewLines };
 }
