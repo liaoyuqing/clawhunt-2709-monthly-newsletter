@@ -138,7 +138,11 @@ add("H", !/<script/i.test(fullHtml) && !/<link[^>]+rel="stylesheet"/i.test(fullH
 const imgSources = Array.from(fullHtml.matchAll(/<img[^>]+src="([^"]+)"/g), (m) => m[1]).filter((src) => !src.includes("{{"));
 add("H", imgSources.length === 3 + 1 || imgSources.length > 3, "embedded image sources=" + imgSources.length + " (all data URIs=" + imgSources.every((src) => src.startsWith("data:image/")) + ")");
 add("H", (fullHtml.match(/width="600"/g) || []).length >= 1 && (fullHtml.match(/max-width:600px/g) || []).length >= 1, "single 600px column with table layout");
-add("H", !/{{[^}]+}}/.test(lightHtml) && !/{{[^}]+}}/.test(fullHtml), "no unresolved template tokens");
+const deckPattern = /padding-top:6px;font:400 12px\/1\.7[^"]*color:#7A7E74;">([^<]*)<\/div>/g;
+const decks = Array.from(fullHtml.matchAll(deckPattern), (m) => m[1]);
+const deckSpecWords = ["最多", "变量", "图位", "上限"];
+const deckClean = decks.length === 6 && decks.every((text) => codepoints(text) <= 30 && deckSpecWords.every((word) => !text.includes(word)));
+add("H", !/{{[^}]+}}/.test(lightHtml) && !/{{[^}]+}}/.test(fullHtml) && deckClean, "no unresolved tokens; decks=" + decks.length + " clean=" + deckClean);
 const memberConsentYes = (fullHtml.match(/data-consent="yes"/g) || []).length;
 const memberConsentNo = (fullHtml.match(/data-consent="no"/g) || []).length;
 add("H", memberConsentYes === 2 && memberConsentNo === 2, "consent rows authorized=" + memberConsentYes + " anonymous=" + memberConsentNo);

@@ -48,11 +48,11 @@
 
 预期输出（数值随内容增删浮动，以下为本仓库当前实测）：
 
-    [build] issue-light.html bytes=11133 modules=3 text-bytes=940
-    [build] issue-full.html bytes=40386 modules=7 text-bytes=3976
-    [build] variant issue-full-minus-podcast.html bytes=37297 modules=6
-    [build] variant issue-full-repeat-events.html bytes=50780 modules=8
-    [build] budget=102400 bytes; largest issue=40386 bytes; remaining=62014 bytes
+    [build] issue-light.html bytes=11099 modules=3 text-bytes=940
+    [build] issue-full.html bytes=40320 modules=7 text-bytes=3976
+    [build] variant issue-full-minus-podcast.html bytes=37234 modules=6
+    [build] variant issue-full-repeat-events.html bytes=50705 modules=8
+    [build] budget=102400 bytes; largest issue=40320 bytes; remaining=62080 bytes
     [build] PASS: no unresolved tokens, every module within its declared block and item cap
 
     node scripts/layout-check.mjs
