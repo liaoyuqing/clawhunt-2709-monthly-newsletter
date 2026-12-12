@@ -5,30 +5,30 @@
     {
       "name": "issue-light",
       "html": "src/templates/issue-light.html",
-      "text": "dist/issue-light.txt",
-      "bytes": 11133,
+      "text": "artifacts/issue-light.txt",
+      "bytes": 11099,
       "textBytes": 940,
       "modules": 3
     },
     {
       "name": "issue-full",
       "html": "src/templates/issue-full.html",
-      "text": "dist/issue-full.txt",
-      "bytes": 40386,
+      "text": "artifacts/issue-full.txt",
+      "bytes": 40320,
       "textBytes": 3976,
       "modules": 7
     },
     {
       "name": "issue-full-minus-podcast",
-      "html": "dist/variants/issue-full-minus-podcast.html",
-      "bytes": 37297,
+      "html": "artifacts/variants/issue-full-minus-podcast.html",
+      "bytes": 37234,
       "modules": 6,
       "variantOf": "issue-full"
     },
     {
       "name": "issue-full-repeat-events",
-      "html": "dist/variants/issue-full-repeat-events.html",
-      "bytes": 50780,
+      "html": "artifacts/variants/issue-full-repeat-events.html",
+      "bytes": 50705,
       "modules": 8,
       "variantOf": "issue-full"
     }

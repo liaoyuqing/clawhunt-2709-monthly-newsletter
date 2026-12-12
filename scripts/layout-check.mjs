@@ -9,8 +9,8 @@ const VIEWPORT = 600;
 
 const targets = [
   { name: "full", file: "src/templates/issue-full.html", expectedModules: 7 },
-  { name: "minus-podcast", file: "dist/variants/issue-full-minus-podcast.html", expectedModules: 6 },
-  { name: "repeat-events", file: "dist/variants/issue-full-repeat-events.html", expectedModules: 8 },
+  { name: "minus-podcast", file: "artifacts/variants/issue-full-minus-podcast.html", expectedModules: 6 },
+  { name: "repeat-events", file: "artifacts/variants/issue-full-repeat-events.html", expectedModules: 8 },
 ];
 
 const browser = await chromium.launch();

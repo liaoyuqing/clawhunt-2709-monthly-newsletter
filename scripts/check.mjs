@@ -33,13 +33,13 @@ const issueLight = JSON.parse(await readText("src/issues/issue-light.json"));
 const issueFull = JSON.parse(await readText("src/issues/issue-full.json"));
 const lightHtml = await readText("src/templates/issue-light.html");
 const fullHtml = await readText("src/templates/issue-full.html");
-const lightText = await readText("dist/issue-light.txt");
-const fullText = await readText("dist/issue-full.txt");
-const minusHtml = await readText("dist/variants/issue-full-minus-podcast.html");
-const repeatHtml = await readText("dist/variants/issue-full-repeat-events.html");
+const lightText = await readText("artifacts/issue-light.txt");
+const fullText = await readText("artifacts/issue-full.txt");
+const minusHtml = await readText("artifacts/variants/issue-full-minus-podcast.html");
+const repeatHtml = await readText("artifacts/variants/issue-full-repeat-events.html");
 const subjectsMd = await readText("subjects.md");
 const readme = await readText("README.md");
-const report = JSON.parse(await readText("dist/build-report.json"));
+const report = JSON.parse(await readText("artifacts/build-report.json"));
 
 const checks = [];
 const add = (ac, ok, detail) => checks.push({ ac, ok, detail });
@@ -167,7 +167,7 @@ const localPaths = scanLocalPaths(allText);
 add("H", localPaths.length === 0, "local paths/file URLs in artefacts=" + localPaths.length);
 const forbidden = findForbiddenWords(allText);
 add("H", forbidden.length === 0, "forbidden words=" + forbidden.join(",") + " count=" + forbidden.length);
-const reportPaths = scanLocalPaths(await readText("dist/build-report.json"));
+const reportPaths = scanLocalPaths(await readText("artifacts/build-report.json"));
 
 const failed = checks.filter((c) => !c.ok);
 for (const c of checks) {

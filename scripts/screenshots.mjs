@@ -11,7 +11,7 @@ const WIDTH = 600;
 const targets = [
   { name: "issue-light", file: "src/templates/issue-light.html" },
   { name: "issue-full", file: "src/templates/issue-full.html" },
-  { name: "issue-full-minus-podcast", file: "dist/variants/issue-full-minus-podcast.html" },
+  { name: "issue-full-minus-podcast", file: "artifacts/variants/issue-full-minus-podcast.html" },
 ];
 
 await mkdir(OUT, { recursive: true });

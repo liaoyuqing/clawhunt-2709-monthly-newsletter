@@ -14,7 +14,7 @@
     },
     {
       "name": "minus-podcast",
-      "source": "dist/variants/issue-full-minus-podcast.html",
+      "source": "artifacts/variants/issue-full-minus-podcast.html",
       "moduleCount": 6,
       "modulesVisible": true,
       "minModuleHeight": 184.9,
@@ -25,7 +25,7 @@
     },
     {
       "name": "repeat-events",
-      "source": "dist/variants/issue-full-repeat-events.html",
+      "source": "artifacts/variants/issue-full-repeat-events.html",
       "moduleCount": 8,
       "modulesVisible": true,
       "minModuleHeight": 184.9,

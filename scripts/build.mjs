@@ -7,7 +7,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const MODULES_DIR = path.join(ROOT, "src", "modules");
 const ISSUES_DIR = path.join(ROOT, "src", "issues");
 const TEMPLATES_DIR = path.join(ROOT, "src", "templates");
-const DIST_DIR = path.join(ROOT, "dist");
+const DIST_DIR = path.join(ROOT, "artifacts");
 const VARIANTS_DIR = path.join(DIST_DIR, "variants");
 
 const manifest = JSON.parse(await readFile(path.join(MODULES_DIR, "manifest.json"), "utf8"));

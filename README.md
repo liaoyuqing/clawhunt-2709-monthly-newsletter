@@ -21,7 +21,7 @@
       check.mjs           逐条 AC 的静态判定与实测值
       check-negative.mjs  反向对照：证明联系方式/本机路径检查确实会报错
       lib/rules.mjs       构建与检查共用的规则
-    dist/                 纯文本版本、变体 HTML、构建报告
+    artifacts/           纯文本版本、变体 HTML、构建报告
     evidence/             截图与布局实测数据
     subjects.md           主题行公式、六个示范与预览文本写法
     package.json / package-lock.json
