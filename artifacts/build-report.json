@@ -4,7 +4,7 @@
   "issues": [
     {
       "name": "issue-light",
-      "html": "src/templates/issue-light.html",
+      "html": "artifacts/issue-light.html",
       "text": "artifacts/issue-light.txt",
       "bytes": 11099,
       "textBytes": 940,
@@ -12,7 +12,7 @@
     },
     {
       "name": "issue-full",
-      "html": "src/templates/issue-full.html",
+      "html": "artifacts/issue-full.html",
       "text": "artifacts/issue-full.txt",
       "bytes": 40320,
       "textBytes": 3976,

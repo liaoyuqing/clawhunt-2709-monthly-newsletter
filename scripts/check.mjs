@@ -31,8 +31,8 @@ const exists = async (name) => {
 const manifest = JSON.parse(await readText("src/modules/manifest.json"));
 const issueLight = JSON.parse(await readText("src/issues/issue-light.json"));
 const issueFull = JSON.parse(await readText("src/issues/issue-full.json"));
-const lightHtml = await readText("src/templates/issue-light.html");
-const fullHtml = await readText("src/templates/issue-full.html");
+const lightHtml = await readText("artifacts/issue-light.html");
+const fullHtml = await readText("artifacts/issue-full.html");
 const lightText = await readText("artifacts/issue-light.txt");
 const fullText = await readText("artifacts/issue-full.txt");
 const minusHtml = await readText("artifacts/variants/issue-full-minus-podcast.html");

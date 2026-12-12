@@ -8,7 +8,7 @@ const rel = (file) => path.relative(ROOT, file).split(path.sep).join("/");
 const VIEWPORT = 600;
 
 const targets = [
-  { name: "full", file: "src/templates/issue-full.html", expectedModules: 7 },
+  { name: "full", file: "artifacts/issue-full.html", expectedModules: 7 },
   { name: "minus-podcast", file: "artifacts/variants/issue-full-minus-podcast.html", expectedModules: 6 },
   { name: "repeat-events", file: "artifacts/variants/issue-full-repeat-events.html", expectedModules: 8 },
 ];

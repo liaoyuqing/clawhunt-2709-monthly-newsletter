@@ -244,7 +244,7 @@ async function writeOutput(file, content) {
   await writeFile(file, content, "utf8");
 }
 
-await mkdir(TEMPLATES_DIR, { recursive: true });
+await mkdir(DIST_DIR, { recursive: true });
 await mkdir(VARIANTS_DIR, { recursive: true });
 
 const light = JSON.parse(await readFile(path.join(ISSUES_DIR, "issue-light.json"), "utf8"));
@@ -253,11 +253,11 @@ const outcomes = [];
 
 for (const [issue, label] of [[light, "issue-light"], [full, "issue-full"]]) {
   const built = buildIssue(issue, label);
-  await writeOutput(path.join(TEMPLATES_DIR, label + ".html"), built.html);
+  await writeOutput(path.join(DIST_DIR, label + ".html"), built.html);
   await writeOutput(path.join(DIST_DIR, label + ".txt"), built.text);
   outcomes.push({
     name: label,
-    html: relative(path.join(TEMPLATES_DIR, label + ".html")),
+    html: relative(path.join(DIST_DIR, label + ".html")),
     text: relative(path.join(DIST_DIR, label + ".txt")),
     bytes: built.bytes,
     textBytes: built.textBytes,

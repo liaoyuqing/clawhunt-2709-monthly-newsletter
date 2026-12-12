@@ -13,7 +13,6 @@
       modules/            七个栏目片段，一个栏目一个文件
       partials/shell.html 单栏 600px 外壳（masthead、模块插槽、页脚）
       issues/             两期示例的数据与内嵌图片
-      templates/          build 渲染出的两期完整 HTML（提交到仓库便于评审）
     scripts/
       build.mjs           拼装 HTML、生成纯文本、校验上限、输出字节数
       layout-check.mjs    用真实浏览器量模块高度与间距，验证删除/重复后重排
@@ -21,7 +20,7 @@
       check.mjs           逐条 AC 的静态判定与实测值
       check-negative.mjs  反向对照：证明联系方式/本机路径检查确实会报错
       lib/rules.mjs       构建与检查共用的规则
-    artifacts/           纯文本版本、变体 HTML、构建报告
+    artifacts/           构建产物：两期完整 HTML、纯文本版本、变体 HTML、构建报告（提交到仓库便于评审）
     evidence/             截图与布局实测数据
     subjects.md           主题行公式、六个示范与预览文本写法
     package.json / package-lock.json

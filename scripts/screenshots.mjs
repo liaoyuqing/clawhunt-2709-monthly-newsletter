@@ -9,8 +9,8 @@ const OUT = path.join(ROOT, "evidence");
 const WIDTH = 600;
 
 const targets = [
-  { name: "issue-light", file: "src/templates/issue-light.html" },
-  { name: "issue-full", file: "src/templates/issue-full.html" },
+  { name: "issue-light", file: "artifacts/issue-light.html" },
+  { name: "issue-full", file: "artifacts/issue-full.html" },
   { name: "issue-full-minus-podcast", file: "artifacts/variants/issue-full-minus-podcast.html" },
 ];
 

@@ -3,7 +3,7 @@
   "variants": [
     {
       "name": "full",
-      "source": "src/templates/issue-full.html",
+      "source": "artifacts/issue-full.html",
       "moduleCount": 7,
       "modulesVisible": true,
       "minModuleHeight": 184.9,
